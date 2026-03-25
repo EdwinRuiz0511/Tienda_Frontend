@@ -1,0 +1,81 @@
+/* Fondo general */
+.home-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(140deg, #141e30, #253f5d);
+
+     background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('/img1.jpg') no-repeat center center/cover;
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta central */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    width: 450px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Título */
+.card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #f1f1f1;
+  line-height: 1.5;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Estilo base */
+.btn {
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  display: block;
+}
+
+/* Login */
+.login {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.login:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* Signup */
+.signup {
+  background-color: #ff9800;
+  color: white;
+}
+
+.signup:hover {
+  background-color: #e68900;
+  transform: scale(1.05);
+}
