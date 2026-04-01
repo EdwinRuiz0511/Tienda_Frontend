@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+              url('/img1.jpg') no-repeat center center/cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.2);
+  box-shadow: 0px 0px 40px rgba(255, 149, 0, 0.3);
+  width: 400px;
+}
+
+/* Título */
+.card h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.subtitle {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs y select */
+input, select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* Estilos específicos para el select y sus opciones */
+select {
+  cursor: pointer;
+}
+
+select option {
+  background: #333;
+  color: white;
+}
+
+/* Para navegadores basados en WebKit (Chrome, Safari, Edge) */
+select option {
+  background-color: #222;
+  color: white;
+}
+
+/* Placeholder para inputs */
+input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* Botón */
+.btn {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup {
+  background-color: #ff9800;
+  color: white;
+}
+
+.signup:hover {
+  background-color: #e68900;
+  transform: scale(1.05);
+}
+
+/* Link login */
+.link-login {
+  display: block;
+  margin-top: 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.link-login:hover {
+  color: white;
+}
+
+/* Pantallas medianas (laptops normales) */
+@media (max-height: 800px) {
+  .card {
+    padding: 30px;
+  }
+
+  input, select {
+    padding: 10px;
+  }
+}
+
+/* Pantallas pequeñas */
+@media (max-height: 600px) {
+  .register-container {
+    align-items: flex-start;
+    padding-top: 30px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  input, select {
+    padding: 8px;
+  }
+
+  .card h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Pantallas MUY pequeñas */
+@media (max-height: 450px) {
+  .card {
+    transform: scale(0.85);
+  }
+}
